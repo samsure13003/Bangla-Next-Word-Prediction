@@ -14,7 +14,8 @@
 
 **Predict the next Bengali word. Generate text. Explore language modeling.**
 
-[🚀 Live App](https://bangla-next-word-prediction-njeoyjmz6uhfq9rzb4jdqz.streamlit.app/) ·
+[![Open the live app](https://img.shields.io/badge/LIVE_DEMO-OPEN_APP-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)](https://bangla-next-word-prediction-njeoyjmz6uhfq9rzb4jdqz.streamlit.app/)
+
 [Explore Notebook](notebooks/Bangla_Next_Word_Bidirectional_RNN.ipynb) ·
 [Dataset](https://huggingface.co/datasets/bigscience-data/roots_indic-bn_bangla_lm) ·
 [Report an Issue](https://github.com/samsure13003/Bangla-Next-Word-Prediction/issues)
