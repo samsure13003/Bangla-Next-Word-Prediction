@@ -14,6 +14,7 @@
 
 **Predict the next Bengali word. Generate text. Explore language modeling.**
 
+[🚀 Live App](https://bangla-next-word-prediction-njeoyjmz6uhfq9rzb4jdqz.streamlit.app/) ·
 [Explore Notebook](notebooks/Bangla_Next_Word_Bidirectional_RNN.ipynb) ·
 [Dataset](https://huggingface.co/datasets/bigscience-data/roots_indic-bn_bangla_lm) ·
 [Report an Issue](https://github.com/samsure13003/Bangla-Next-Word-Prediction/issues)
@@ -42,7 +43,7 @@ The primary objective is to build a reproducible Bengali language-modeling pipel
 - Understand the application of Bidirectional LSTM in language modeling.
 - Build a complete NLP pipeline, from text preprocessing to model evaluation.
 - Evaluate language-model performance using perplexity and top-k accuracy.
-- Serve the trained model through a local interactive Streamlit application.
+- Serve the trained model through an interactive Streamlit application.
 - Explore the limitations of word-level language modeling for Bengali text.
 
 ---
