@@ -1,0 +1,4 @@
+numpy>=1.26,<2.1
+streamlit>=1.51,<2
+tensorflow-intel==2.18.0; platform_system == "Windows"
+tensorflow==2.18.0; platform_system != "Windows"
